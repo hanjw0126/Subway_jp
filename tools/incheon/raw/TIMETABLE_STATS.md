@@ -5,6 +5,6 @@
 - DAY: IC1 WEEKDAY: 역 33곳, 전 구간 63분 0초, 열차 306편
 - DAY: IC2 WEEKDAY: 역 27곳, 전 구간 52분 0초, 열차 466편
 - SAT: IC1 HOLIDAY: 역 33곳, 전 구간 63분 0초, 열차 272편
-- SAT: IC2 HOLIDAY: 역 27곳, 전 구간 52분 30초, 열차 380편
+- SAT: IC2 HOLIDAY: 역 27곳, 전 구간 53분 0초, 열차 380편
 - END: IC1 HOLIDAY: 역 33곳, 전 구간 63분 0초, 열차 272편
-- END: IC2 HOLIDAY: 역 27곳, 전 구간 52분 30초, 열차 380편
+- END: IC2 HOLIDAY: 역 27곳, 전 구간 53분 0초, 열차 380편
